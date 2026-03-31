@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+        .box {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Hello! I'm John</h1>
+    <p>This is my first GitHub project.</p>
+
+    <h2>About Me</h2>
+    <p>I like playing games and learning new things.</p>
+
+    <h2>My Hobbies</h2>
+    <ul style="list-style: none; padding: 0;">
+        <li>🎮 Gaming</li>
+        <li>📺 Watching videos</li>
+        <li>💻 Learning coding</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Email: lomboyjohnaxell@gmail.com</p>
+</div>
+
+</body>
+</html>
